@@ -47,7 +47,10 @@ h1 {
 <div class="container">
 
 <!-- Upload her photo as photo.jpg in your GitHub repository -->
-<img src="photo.jpg" alt="Sharuu">
+<img
+src="https://drive.google.com/uc?export=view&id=1MMmOsJitWL4JgG8wU_PlGjv_aYryBfrx"
+alt="Sharuu 🌙🖤"
+style="width:100%; border-radius:15px;">
 
 <h1>Sharuu 🌙🖤🧿</h1>
 
